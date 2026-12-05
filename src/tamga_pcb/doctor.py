@@ -134,6 +134,8 @@ def checks(fix: bool = False) -> list[tuple[str, str, str, str]]:
 def main(argv: list[str]) -> int:
     import logging
     logging.getLogger("httpx").setLevel(logging.WARNING)  # "HTTP Request: ..." satırları çıktıyı kirletir
+    from . import __version__
+    print(f"tamga-pcb {__version__}")  # bug raporlarında sürüm doctor çıktısıyla birlikte gelsin
     fix = "--fix" in argv
     rows = checks(fix)
     mark = {"ok": "✓", "fail": "✗", "warn": "!", "info": "→"}
