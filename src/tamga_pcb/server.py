@@ -473,6 +473,10 @@ def import_board(input_path: str, fmt: str = "auto", out_path: str = "") -> dict
 
 def main() -> None:
     import sys
+    if sys.argv[1:2] in (["--version"], ["-V"]):
+        from . import __version__
+        print(f"tamga-pcb {__version__}")
+        sys.exit(0)
     if sys.argv[1:2] == ["doctor"]:
         from . import doctor
         sys.exit(doctor.main(sys.argv[2:]))
