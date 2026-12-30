@@ -174,6 +174,9 @@ Claude follows the same steps every time.
 | `export_fab` | Gerbers, drill, BOM and CPL for JLCPCB; optional schematic PDF, STEP, ODB++, IPC-2581 and a parts-cost summary. |
 | `import_board` | Bring in Altium, Eagle, PADS or CADSTAR boards. |
 
+On 6-layer boards, `set_netclass` estimates track widths using the [JLC06161H-3313 stackup](https://jlcpcb.com/impedance)
+(1.6 mm board, 0.0994 mm from the outer layer to L2, εr = 4.1). Check the actual stackup and widths with your fab.
+
 ## Why it is cheap on tokens
 
 | Choice | Effect |

@@ -12,6 +12,7 @@ import math
 STACKUPS = {
     2: (1.53, 4.5, "JLCPCB 2-layer 1.6 mm FR-4, reference plane on the far side"),
     4: (0.2104, 4.4, "JLCPCB 4-layer JLC04161H-7628, outer layer over In1"),
+    6: (0.0994, 4.1, "JLCPCB 6-layer JLC06161H-3313, outer layer over In1, https://jlcpcb.com/impedance"),
 }
 COPPER_MM = 0.035  # 1 oz
 
