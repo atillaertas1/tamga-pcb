@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- `set_netclass` can now estimate impedance-controlled track widths on 6-layer boards using JLC06161H-3313.
 - `tamga --version` (`-V`) prints the installed version; `tamga doctor` shows it on its first line.
 
 ## 0.1.0 (2026-11-25)

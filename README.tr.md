@@ -173,6 +173,10 @@ Claude her seferinde aynı adımları izler.
 | `export_fab` | JLCPCB için Gerber, delik, BOM ve CPL; istenirse şematik PDF, STEP, ODB++, IPC-2581 ve parça maliyet özeti. |
 | `import_board` | Altium, Eagle, PADS ya da CADSTAR kartlarını içe aktarır. |
 
+6 katmanlı kartlarda `set_netclass` iz genişliğini [JLC06161H-3313 katman yapısına](https://jlcpcb.com/impedance)
+göre hesaplar (1,6 mm kart, dış katman ile L2 arasında 0,0994 mm, εr = 4,1). Katman yapısını ve iz genişliklerini
+üreticinizle doğrulayın.
+
 ## Geliştirme
 
 ```bash
